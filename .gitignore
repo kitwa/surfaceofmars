@@ -1,0 +1,12 @@
+# C# bin, obj and test
+App/bin
+App/obj
+App.Tests/bin
+App.Tests/obj
+
+# Dependencies directory of Node.js
+# In case the candidate installs some Node tools.
+node_modules/
+
+# JUnit test reports
+junit-reports/
